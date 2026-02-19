@@ -1,3 +1,20 @@
+## 2.17.4
+* Fixes web plugin registration bug preventing automatic inclusion in Flutter's plugin registrant. (Web)
+
+## 2.17.3
+* Fixes Base64URL encoding truncation in Windows WebAuthn helper. (Windows)
+
+## 2.17.2
+* Fixes minor issues.
+
+## 2.17.1
+* Officially adds support for Windows.
+* Fixes minor issues.
+
+## 2.17.0
+* Adds support for Windows.
+* Adds JSON String serliazation to platform interfaces.
+
 ## 2.16.0
 * Fixes `Attestation` not being passed to the register function. (Web)
 * Passes `Attestation` and `ResidentKey` params to Security Key Register Handler. (iOS & macOS)
